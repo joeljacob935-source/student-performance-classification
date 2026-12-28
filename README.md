@@ -1,4 +1,6 @@
-# Does joining activities help predict who passes?
+# Beyond Study Hours
+
+### Does joining activities help predict who passes?
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-257de0) ![scikit-learn](https://img.shields.io/badge/models-scikit--learn-f47230) ![Students](https://img.shields.io/badge/data-395%20students-008a80)
 
@@ -25,7 +27,7 @@ My hypothesis was that activities would raise F1 slightly. They might show how e
 
 ## The data
 
-395 mathematics students aged 15 to 22, with 21 columns. This is a course version of the public [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance).
+395 mathematics students aged 15 to 22, with 21 columns. This is a modified copy of the public [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance).
 
 | Column | Meaning | Missing |
 |---|---|---|
@@ -128,7 +130,7 @@ This does not mean that joining a club would help this student pass. The data sh
 - The results come from one dataset and one main split.
 - `activities` does not say which activity, or how often. The study looked at specific kinds.
 - The study followed younger students over several years. This data is a single snapshot.
-- I kept the settings fixed, as the brief asked. Weighting the rare "fail" cases more heavily could be a useful next step.
+- I fixed the settings before looking at the results and did not tune them. Weighting the rare "fail" cases more heavily could be a useful next step.
 
 ## Run it
 
@@ -145,7 +147,6 @@ This reruns every model, saves the tables in `results/` and redraws the graphs. 
 ```
 analysis.py       the full analysis in one script
 notebook/         the original notebook, with outputs
-report/           the written report (PDF)
 data/             the dataset and what each column means
 results/          tables saved by analysis.py
 images/           graphs used on this page
