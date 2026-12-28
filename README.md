@@ -1,4 +1,4 @@
-# Beyond Study Hours
+# Student Performance Classification
 
 ### Does joining activities help predict who passes?
 
