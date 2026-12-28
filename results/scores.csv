@@ -1,0 +1,6 @@
+model,test_accuracy,test_f1,cv_f1,fail_called_fail,fail_called_pass,pass_called_fail,pass_called_pass
+Logistic A,0.7059,0.8276,0.8371,0,33,2,84
+Logistic B,0.6891,0.8159,0.8372,0,33,4,82
+Tree A,0.5966,0.7391,0.8284,3,30,18,68
+Tree B,0.5966,0.7391,0.8321,3,30,18,68
+Always pass,0.7227,0.839,,0,33,0,86
